@@ -1,0 +1,12 @@
+{
+  "name": "ul-1422",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CVE-2026-43720 userland, PS5 14.22 only",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "validate": "node harness/validate.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
